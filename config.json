@@ -4,7 +4,7 @@
       "key": "madou",
       "name": "madou",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/hh8825276/22@main/madou.py",
+      "api": "https://cdn.jsdmirror.com/gh/hh8825276/22@main/config.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
