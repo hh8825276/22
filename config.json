@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "madou",
-      "name": "麻豆",
+      "name": "madou",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/hh8825276/22@main/madou.py",
       "searchable": 1,
